@@ -1,0 +1,22 @@
+{
+  "name": "Curso Python II - Profesional",
+  "short_name": "Python II Pro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f111a",
+  "theme_color": "#306998",
+  "orientation": "any",
+  "description": "De Script a Sistema Profesional. Curso Python II con MUAR 2.0",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

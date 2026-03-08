@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Python II | De Script a Sistema Profesional</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#0f111a">
+    <meta name="description" content="Curso Python II con metodología MUAR. Transforma tus scripts en sistemas profesionales.">
+</head>
+<body>
+
+    <!-- ================= LANDING PAGE ================= -->
+    <div id="landing-page" class="landing-container bg-landing">
+        <div class="overlay"></div>
+        <div class="particles"></div>
+        
+        <div class="landing-content">
+            <div class="landing-hero">
+                <div class="hero-icon">🐍⚡</div>
+            </div>
+            
+            <h1 class="landing-title">Curso Python II</h1>
+            <p class="landing-subtitle">De Script a Sistema Profesional</p>
+            
+            <div class="landing-description">
+                <p>Este no es un curso intermedio tradicional. Aquí <strong>transformarás</strong> el proyecto del Curso I en un sistema profesional completo, listo para producción.</p>
+                
+                <div class="method-cards">
+                    <div class="method-card">
+                        <span class="method-icon">🧪</span>
+                        <h3>Código Robusto</h3>
+                        <p>Testing, logging, excepciones profesionales</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="method-icon">🌐</span>
+                        <h3>APIs & Web</h3>
+                        <p>REST, autenticación, comunicación externa</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="method-icon">🗄️</span>
+                        <h3>Bases de Datos</h3>
+                        <p>SQL, ORM, migraciones, NoSQL</p>
+                    </div>
+                    <div class="method-card">
+                        <span class="method-icon">🚀</span>
+                        <h3>Deployment</h3>
+                        <p>Docker, CI/CD, cloud, monitoreo</p>
+                    </div>
+                </div>
+
+                <div class="landing-objective">
+                    <h4>🎓 Objetivo del Curso II</h4>
+                    <p>Al finalizar, habrás transformado tu Bitácora de Misiones en un <strong>sistema web completo</strong> con API, base de datos, testing automático y deployment en la nube. Nivel: Desarrollador Python Junior-Mid.</p>
+                </div>
+
+                <div class="prerequisites">
+                    <h4>⚠️ Prerrequisitos</h4>
+                    <p>✅ Curso Python I completado o conocimientos equivalentes (variables, funciones, clases, JSON)</p>
+                </div>
+            </div>
+
+            <button class="btn-landing" onclick="enterCourse()">
+                Comenzar Curso II →
+            </button>
+            
+            <div class="countdown">
+                <p>Redirigiendo en <span id="countdown-timer">7</span> segundos...</p>
+            </div>
+
+            <div class="landing-footer">
+                <p>Continuación natural del Curso Python I con MUAR 2.0</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= APP PRINCIPAL ================= -->
+    <div id="main-app" class="app-container" style="display: none;">
+        
+        <!-- Navegación Global -->
+        <nav class="sidebar">
+            <div class="logo">Python II <span class="highlight">Pro</span></div>
+            
+            <div class="nav-group">
+                <p class="nav-label">CURSO</p>
+                <ul class="nav-links">
+                    <li onclick="switchPart('p1')" id="nav-p1">P1: Robustez</li>
+                    <li onclick="switchPart('p2')" id="nav-p2">P2: APIs</li>
+                    <li onclick="switchPart('p3')" id="nav-p3">P3: Datos</li>
+                    <li onclick="switchPart('p4')" id="nav-p4">P4: Concurrencia</li>
+                    <li onclick="switchPart('p5')" id="nav-p5">P5: Deployment</li>
+                </ul>
+            </div>
+
+            <div class="nav-group">
+                <p class="nav-label">CIERRE</p>
+                <ul class="nav-links">
+                    <li onclick="switchPart('post')" id="nav-post">Post Python II</li>
+                </ul>
+            </div>
+
+            <div class="progress-container">
+                <p>Progreso Global</p>
+                <div class="progress-bar"><div class="fill" id="global-progress" style="width: 0%"></div></div>
+            </div>
+        </nav>
+
+        <!-- Contenido Principal -->
+        <main class="content">
+
+            <!-- ================= PARTE 1: ROBUSTEZ (GITHUB) ================= -->
+            <div id="part-p1" class="part-container bg-github">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Parte 1: Robustez y Calidad de Código</h1>
+                    <p>Faro Industrial: GitHub. Código que resiste, no solo que funciona.</p>
+                </header>
+
+                <div class="internal-nav">
+                    <button onclick="scrollToSection('p1-intro')">Inicio</button>
+                    <button onclick="scrollToSection('p1-faro')">Faro: GitHub</button>
+                    <button onclick="scrollToSection('p1-errores')">Errores</button>
+                    <button onclick="scrollToSection('p1-testing')">Testing</button>
+                    <button onclick="scrollToSection('p1-proyecto')">Proyecto Hilo</button>
+                    <button onclick="scrollToSection('p1-quiz')">Quiz</button>
+                    <button onclick="scrollToSection('p1-anexos')">Anexos</button>
+                </div>
+
+                <section id="p1-intro" class="section">
+                    <article class="card">
+                        <h2>Bienvenido al Nivel Profesional</h2>
+                        <p>En el Curso I, tu código <strong>funcionaba</strong>. En el Curso II, tu código debe <strong>resistir</strong>. Manejo de errores, logging, testing y documentación son lo que separa un script de un sistema profesional.</p>
+                        <div class="quote-box">"Cualquiera puede escribir código que la computadora entienda. Los buenos programadores escriben código que los humanos entiendan." — Martin Fowler</div>
+                    </article>
+                </section>
+
+                <section id="p1-faro" class="section">
+                    <article class="card">
+                        <h2>El Faro Industrial: GitHub</h2>
+                        <p>GitHub no es solo un lugar para guardar código. Es el estándar de <strong>calidad colaborativa</strong>. Code review, CI/CD, issues, pull requests: todo está diseñado para asegurar que el código que llega a producción es robusto.</p>
+                        <div class="info-box">
+                            <p><strong>📊 Dato:</strong> El 90% de las empresas tech usan GitHub para gestión de código y calidad.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p1-errores" class="section">
+                    <article class="card">
+                        <h2>Manejo de Errores Avanzado</h2>
+                        <p>Ya conoces try/except básico. Ahora vamos al nivel profesional: excepciones personalizadas, logging estructurado, y recuperación elegante de fallos.</p>
+                        
+                        <div class="code-block">
+<pre><code><span class="comment"># Curso I - Básico</span>
+try:
+    datos = json.load(archivo)
+except:
+    print("Error")
+
+<span class="comment"># Curso II - Profesional</span>
+import logging
+from typing import Optional, Dict
+
+logger = logging.getLogger(__name__)
+
+class MisionDataError(Exception):
+    """Excepción personalizada para datos de misión inválidos."""
+    pass
+
+def cargar_misiones(ruta: str) -> Optional[Dict]:
+    """Carga misiones desde JSON con manejo robusto de errores."""
+    try:
+        with open(ruta, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    except FileNotFoundError:
+        logger.warning(f"Archivo no encontrado: {ruta}")
+        return None
+    except json.JSONDecodeError as e:
+        logger.error(f"JSON inválido en {ruta}: {e}")
+        raise MisionDataError(f"Datos corruptos: {ruta}") from e</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p1-testing" class="section">
+                    <article class="card">
+                        <h2>Testing Unitario con pytest</h2>
+                        <p>Los profesionales no prueban manualmente. Escriben tests automáticos que se ejecutan con cada cambio.</p>
+                        
+                        <div class="code-block">
+<pre><code><span class="comment"># test_misiones.py</span>
+import pytest
+from misiones import Mision, cargar_misiones
+
+def test_mision_estado_vuelo():
+    """Verifica que una misión con altitud > 0 está EN VUELO."""
+    mision = Mision("Ana", 1500)
+    assert mision.verificar_estado() == "EN VUELO"
+
+def test_mision_estado_tierra():
+    """Verifica que una misión con altitud 0 está EN TIERRA."""
+    mision = Mision("Carlos", 0)
+    assert mision.verificar_estado() == "EN TIERRA"
+
+def test_cargar_misiones_archivo_inexistente():
+    """Verifica manejo de archivo no encontrado."""
+    resultado = cargar_misiones("no_existe.json")
+    assert resultado is None
+
+@pytest.mark.parametrize("altitud,esperado", [
+    (0, "EN TIERRA"),
+    (100, "EN VUELO"),
+    (5000, "EN VUELO")
+])
+def test_mision_parametrizado(altitud, esperado):
+    """Test parametrizado para múltiples casos."""
+    mision = Mision("Test", altitud)
+    assert mision.verificar_estado() == esperado</code></pre>
+                        </div>
+
+                        <div class="info-box">
+                            <p><strong>💡 Ejecutar tests:</strong> <code>pytest --cov=misiones</code></p>
+                            <p><strong>📈 Coverage objetivo:</strong> >80%</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p1-proyecto" class="section">
+                    <article class="card">
+                        <h2>Proyecto Hilo: Sistema Robusto (v4.0)</h2>
+                        <p>Transformamos la Bitácora del Curso I en un sistema con logging, testing y excepciones profesionales.</p>
+
+                        <div class="challenge">
+                            <h3>🛠️ Tu Turno</h3>
+                            <p>1. Agrega logging a todas las operaciones del sistema.</p>
+                            <p>2. Crea 5+ tests unitarios para las funciones principales.</p>
+                            <p>3. Implementa al menos 2 excepciones personalizadas.</p>
+                            <p>4. Añade type hints a todas las funciones.</p>
+                            <p>5. Configura pre-commit hooks para formato automático.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p1-quiz" class="section">
+                    <article class="card quiz-card">
+                        <h2>📝 Quiz de Validación - Parte 1</h2>
+                        <div class="quiz-question">
+                            <p><strong>1. ¿Qué módulo se usa para logging en Python?</strong></p>
+                            <label><input type="radio" name="q1" value="a"> a) log</label>
+                            <label><input type="radio" name="q1" value="b"> b) logging</label>
+                            <label><input type="radio" name="q1" value="c"> c) logger</label>
+                            <p class="quiz-feedback" id="p1-q1-feedback"></p>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. ¿Qué comando ejecuta tests con pytest?</strong></p>
+                            <label><input type="radio" name="q2" value="a"> a) python test.py</label>
+                            <label><input type="radio" name="q2" value="b"> b) run tests</label>
+                            <label><input type="radio" name="q2" value="c"> c) pytest</label>
+                            <p class="quiz-feedback" id="p1-q2-feedback"></p>
+                        </div>
+                        <button class="btn-primary" onclick="checkQuiz('p1')">Verificar Respuestas</button>
+                        <p class="quiz-result" id="p1-result"></p>
+                    </article>
+                </section>
+
+                <section id="p1-anexos" class="section">
+                    <div class="grid-2">
+                        <article class="card">
+                            <h2>📖 Glosario P1</h2>
+                            <ul>
+                                <li><strong>Logging:</strong> Registro estructurado de eventos</li>
+                                <li><strong>Exception:</strong> Objeto que representa un error</li>
+                                <li><strong>Unit Test:</strong> Prueba automática de una función</li>
+                                <li><strong>Coverage:</strong> Porcentaje de código testeado</li>
+                                <li><strong>Type Hint:</strong> Anotación de tipos de datos</li>
+                                <li><strong>PEP 8:</strong> Estilo de código Python</li>
+                            </ul>
+                        </article>
+                        <article class="card error-log">
+                            <h2>⚠️ Errores Comunes</h2>
+                            <div class="error-item">
+                                <strong>Bare except</strong>
+                                <p>Nunca uses except: solo. Especifica la excepción</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Print en producción</strong>
+                                <p>Usa logging, no print(), para sistemas reales</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Tests sin assertions</strong>
+                                <p>Un test sin assert no valida nada</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="nav-footer">
+                        <button class="btn-primary" onclick="switchPart('p2')">Ir a Parte 2: APIs →</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= PARTE 2: APIs (STRIPE) ================= -->
+            <div id="part-p2" class="part-container bg-stripe">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Parte 2: APIs y Comunicación</h1>
+                    <p>Faro Industrial: Stripe. La mejor API del mundo como referencia.</p>
+                </header>
+
+                <div class="internal-nav">
+                    <button onclick="scrollToSection('p2-intro')">Inicio</button>
+                    <button onclick="scrollToSection('p2-faro')">Faro: Stripe</button>
+                    <button onclick="scrollToSection('p2-rest')">REST</button>
+                    <button onclick="scrollToSection('p2-fastapi')">FastAPI</button>
+                    <button onclick="scrollToSection('p2-proyecto')">Proyecto Hilo</button>
+                    <button onclick="scrollToSection('p2-quiz')">Quiz</button>
+                    <button onclick="scrollToSection('p2-anexos')">Anexos</button>
+                </div>
+
+                <section id="p2-intro" class="section">
+                    <article class="card">
+                        <h2>Tu Programa Ya No Vive Aislado</h2>
+                        <p>Hasta ahora, tu sistema funcionaba en tu computadora. Ahora aprenderás a comunicarte con el mundo exterior: consumir APIs de terceros y crear las tuyas propias.</p>
+                    </article>
+                </section>
+
+                <section id="p2-faro" class="section">
+                    <article class="card">
+                        <h2>El Faro Industrial: Stripe</h2>
+                        <p>Stripe tiene <strong>la mejor API del mundo</strong>. Documentación impecable, SDKs en todos los lenguajes, versionado claro, y developer experience excepcional. Es el estándar a seguir.</p>
+                        <div class="code-snippet">
+                            <span class="comment"># Ejemplo de API Stripe (referencia)</span><br>
+                            stripe.PaymentIntent.create(<br>
+                            &nbsp;&nbsp;amount=2000,<br>
+                            &nbsp;&nbsp;currency="usd"<br>
+                            )
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p2-rest" class="section">
+                    <article class="card">
+                        <h2>HTTP y REST Fundamentos</h2>
+                        <p>REST es el estándar para APIs web. Entiende los métodos, status codes, y cómo estructurar tus endpoints.</p>
+                        
+                        <div class="info-box">
+                            <p><strong>GET:</strong> Obtener recursos | <strong>POST:</strong> Crear recursos | <strong>PUT:</strong> Actualizar | <strong>DELETE:</strong> Eliminar</p>
+                            <p><strong>200:</strong> OK | <strong>201:</strong> Creado | <strong>400:</strong> Bad Request | <strong>404:</strong> No Found | <strong>500:</strong> Server Error</p>
+                        </div>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># Consumir API externa con requests</span>
+import requests
+
+def obtener_telemetria(mision_id: str) -> dict:
+    """Obtiene datos de telemetría desde API externa."""
+    response = requests.get(
+        f"https://api.telemetria.com/misiones/{mision_id}",
+        headers={"Authorization": "Bearer TOKEN"}
+    )
+    response.raise_for_status()  # Lanza excepción si hay error
+    return response.json()</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p2-fastapi" class="section">
+                    <article class="card">
+                        <h2>Crear tu API con FastAPI</h2>
+                        <p>FastAPI es moderno, rápido, y genera documentación automática. Perfecto para nuestro Sistema de Misiones.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># main.py - API del Sistema de Misiones</span>
+from fastapi import FastAPI, HTTPException, Depends
+from fastapi.security import HTTPBearer
+from pydantic import BaseModel
+
+app = FastAPI(title="Sistema de Misiones API")
+security = HTTPBearer()
+
+class MisionCreate(BaseModel):
+    comandante: str
+    altitud: int
+
+class MisionResponse(BaseModel):
+    id: int
+    comandante: str
+    altitud: int
+    estado: str
+
+@app.get("/misiones/", response_model=list[MisionResponse])
+async def listar_misiones(token: str = Depends(security)):
+    """Lista todas las misiones."""
+    return db.obtener_todas_las_misiones()
+
+@app.get("/misiones/{mision_id}", response_model=MisionResponse)
+async def obtener_mision(mision_id: int, token: str = Depends(security)):
+    """Obtiene una misión por ID."""
+    mision = db.buscar_mision(mision_id)
+    if not mision:
+        raise HTTPException(status_code=404, detail="Misión no encontrada")
+    return mision
+
+@app.post("/misiones/", response_model=MisionResponse, status_code=201)
+async def crear_mision(mision: MisionCreate, token: str = Depends(security)):
+    """Crea una nueva misión."""
+    return db.guardar_mision(mision)</code></pre>
+                        </div>
+
+                        <div class="info-box">
+                            <p><strong>📚 Documentación automática:</strong> <code>http://localhost:8000/docs</code></p>
+                            <p><strong>🚀 Ejecutar:</strong> <code>uvicorn main:app --reload</code></p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p2-proyecto" class="section">
+                    <article class="card">
+                        <h2>Proyecto Hilo: API de Misiones (v4.5)</h2>
+                        <p>Tu sistema ahora tiene una API REST completa. Puedes consultar misiones desde el navegador, aplicaciones móviles, o cualquier cliente HTTP.</p>
+
+                        <div class="challenge">
+                            <h3>🛠️ Tu Turno</h3>
+                            <p>1. Crea 5+ endpoints para tu API (CRUD completo).</p>
+                            <p>2. Implementa autenticación con API keys o JWT.</p>
+                            <p>3. Agrega validación de datos con Pydantic.</p>
+                            <p>4. Documenta todos los endpoints con docstrings.</p>
+                            <p>5. Prueba tu API con Swagger UI (/docs).</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p2-quiz" class="section">
+                    <article class="card quiz-card">
+                        <h2>📝 Quiz de Validación - Parte 2</h2>
+                        <div class="quiz-question">
+                            <p><strong>1. ¿Qué método HTTP se usa para crear recursos?</strong></p>
+                            <label><input type="radio" name="q1" value="a"> a) GET</label>
+                            <label><input type="radio" name="q1" value="b"> b) POST</label>
+                            <label><input type="radio" name="q1" value="c"> c) DELETE</label>
+                            <p class="quiz-feedback" id="p2-q1-feedback"></p>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. ¿Qué status code indica 'Recurso no encontrado'?</strong></p>
+                            <label><input type="radio" name="q2" value="a"> a) 200</label>
+                            <label><input type="radio" name="q2" value="b"> b) 404</label>
+                            <label><input type="radio" name="q2" value="c"> c) 500</label>
+                            <p class="quiz-feedback" id="p2-q2-feedback"></p>
+                        </div>
+                        <button class="btn-primary" onclick="checkQuiz('p2')">Verificar Respuestas</button>
+                        <p class="quiz-result" id="p2-result"></p>
+                    </article>
+                </section>
+
+                <section id="p2-anexos" class="section">
+                    <div class="grid-2">
+                        <article class="card">
+                            <h2>📖 Glosario P2</h2>
+                            <ul>
+                                <li><strong>API:</strong> Interfaz de Programación de Aplicaciones</li>
+                                <li><strong>REST:</strong> Representational State Transfer</li>
+                                <li><strong>Endpoint:</strong> URL de un recurso de API</li>
+                                <li><strong>JWT:</strong> JSON Web Token (autenticación)</li>
+                                <li><strong>Pydantic:</strong> Validación de datos con type hints</li>
+                                <li><strong>Swagger:</strong> Documentación automática de APIs</li>
+                            </ul>
+                        </article>
+                        <article class="card error-log">
+                            <h2>⚠️ Errores Comunes</h2>
+                            <div class="error-item">
+                                <strong>Sin autenticación</strong>
+                                <p>Nunca expongas una API sin protección en producción</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Validación en cliente</strong>
+                                <p>Siempre valida datos en el servidor, no confíes en el cliente</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Logging de secrets</strong>
+                                <p>Nunca loguees tokens, passwords o API keys</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="nav-footer">
+                        <button class="btn-secondary" onclick="switchPart('p1')">← Volver a Parte 1</button>
+                        <button class="btn-primary" onclick="switchPart('p3')">Ir a Parte 3: Datos →</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= PARTE 3: DATOS (NETFLIX) ================= -->
+            <div id="part-p3" class="part-container bg-netflix">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Parte 3: Bases de Datos Profesionales</h1>
+                    <p>Faro Industrial: Netflix. Datos a escala, SQL + NoSQL.</p>
+                </header>
+
+                <div class="internal-nav">
+                    <button onclick="scrollToSection('p3-intro')">Inicio</button>
+                    <button onclick="scrollToSection('p3-faro')">Faro: Netflix</button>
+                    <button onclick="scrollToSection('p3-sql')">SQL + ORM</button>
+                    <button onclick="scrollToSection('p3-mongo')">NoSQL</button>
+                    <button onclick="scrollToSection('p3-proyecto')">Proyecto Hilo</button>
+                    <button onclick="scrollToSection('p3-quiz')">Quiz</button>
+                    <button onclick="scrollToSection('p3-anexos')">Anexos</button>
+                </div>
+
+                <section id="p3-intro" class="section">
+                    <article class="card">
+                        <h2>Los Datos No Viven en JSONs</h2>
+                        <p>Es hora de migrar de archivos JSON a bases de datos profesionales. Aprenderás SQL relacional y NoSQL documental.</p>
+                    </article>
+                </section>
+
+                <section id="p3-faro" class="section">
+                    <article class="card">
+                        <h2>El Faro Industrial: Netflix</h2>
+                        <p>Netflix maneja petabytes de datos de usuarios, visualizaciones, y recomendaciones. Usan una combinación de SQL (para datos transaccionales) y NoSQL (para logs y eventos).</p>
+                    </article>
+                </section>
+
+                <section id="p3-sql" class="section">
+                    <article class="card">
+                        <h2>SQL y SQLAlchemy ORM</h2>
+                        <p>SQLAlchemy es el ORM más popular de Python. Te permite trabajar con bases de datos usando objetos Python.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># models.py - Modelos SQLAlchemy</span>
+from sqlalchemy import Column, Integer, String, DateTime, ForeignKey
+from sqlalchemy.orm import relationship, declarative_base
+from datetime import datetime
+
+Base = declarative_base()
+
+class Mision(Base):
+    __tablename__ = "misiones"
+    
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    comandante = Column(String, nullable=False)
+    altitud = Column(Integer, default=0)
+    estado = Column(String, default="ACTIVA")
+    fecha_creacion = Column(DateTime, default=datetime.utcnow)
+    
+    logs = relationship("LogMision", back_populates="mision")
+
+class LogMision(Base):
+    __tablename__ = "logs_mision"
+    
+    id = Column(Integer, primary_key=True)
+    mision_id = Column(Integer, ForeignKey("misiones.id"))
+    evento = Column(String)
+    timestamp = Column(DateTime, default=datetime.utcnow)
+    
+    mision = relationship("Mision", back_populates="logs")
+
+<span class="comment"># Uso del ORM</span>
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+
+engine = create_engine("sqlite:///misiones.db")
+Base.metadata.create_all(engine)
+Session = sessionmaker(bind=engine)
+session = Session()
+
+nueva_mision = Mision(comandante="Ana", altitud=1500)
+session.add(nueva_mision)
+session.commit()</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p3-mongo" class="section">
+                    <article class="card">
+                        <h2>NoSQL con MongoDB</h2>
+                        <p>Para logs, eventos y datos no estructurados, MongoDB es ideal. Documentos JSON nativos, escalabilidad horizontal.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># MongoDB con PyMongo</span>
+from pymongo import MongoClient
+from datetime import datetime
+
+client = MongoClient("mongodb://localhost:27017/")
+db = client["sistema_misiones"]
+logs_collection = db["logs"]
+
+def guardar_log(mision_id: int, evento: str, datos: dict):
+    """Guarda un log en MongoDB."""
+    log = {
+        "mision_id": mision_id,
+        "evento": evento,
+        "datos": datos,
+        "timestamp": datetime.utcnow()
+    }
+    logs_collection.insert_one(log)
+
+<span class="comment"># Query en MongoDB</span>
+logs = logs_collection.find({"mision_id": 123})
+for log in logs:
+    print(log["evento"])</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p3-proyecto" class="section">
+                    <article class="card">
+                        <h2>Proyecto Hilo: Sistema con DB (v5.0)</h2>
+                        <p>Migramos todo el sistema a SQLAlchemy + MongoDB. Los datos ahora persisten profesionalmente.</p>
+
+                        <div class="challenge">
+                            <h3>🛠️ Tu Turno</h3>
+                            <p>1. Crea modelos SQLAlchemy para todas tus entidades.</p>
+                            <p>2. Implementa migraciones con Alembic.</p>
+                            <p>3. Configura MongoDB para logs y eventos.</p>
+                            <p>4. Crea relaciones entre tablas (uno-a-muchos, muchos-a-muchos).</p>
+                            <p>5. Optimiza queries con índices.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p3-quiz" class="section">
+                    <article class="card quiz-card">
+                        <h2>📝 Quiz de Validación - Parte 3</h2>
+                        <div class="quiz-question">
+                            <p><strong>1. ¿Qué es un ORM?</strong></p>
+                            <label><input type="radio" name="q1" value="a"> a) Object Relational Mapping</label>
+                            <label><input type="radio" name="q1" value="b"> b) Online Resource Manager</label>
+                            <label><input type="radio" name="q1" value="c"> c) Operation Request Module</label>
+                            <p class="quiz-feedback" id="p3-q1-feedback"></p>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. ¿MongoDB es qué tipo de base de datos?</strong></p>
+                            <label><input type="radio" name="q2" value="a"> a) Relacional</label>
+                            <label><input type="radio" name="q2" value="b"> b) NoSQL Documental</label>
+                            <label><input type="radio" name="q2" value="c"> c) Graph Database</label>
+                            <p class="quiz-feedback" id="p3-q2-feedback"></p>
+                        </div>
+                        <button class="btn-primary" onclick="checkQuiz('p3')">Verificar Respuestas</button>
+                        <p class="quiz-result" id="p3-result"></p>
+                    </article>
+                </section>
+
+                <section id="p3-anexos" class="section">
+                    <div class="grid-2">
+                        <article class="card">
+                            <h2>📖 Glosario P3</h2>
+                            <ul>
+                                <li><strong>ORM:</strong> Mapeo Objeto-Relacional</li>
+                                <li><strong>SQLAlchemy:</strong> ORM de Python</li>
+                                <li><strong>Migración:</strong> Versionado de schema de DB</li>
+                                <li><strong>NoSQL:</strong> Base de datos no relacional</li>
+                                <li><strong>Documento:</strong> Unidad de datos en MongoDB</li>
+                                <li><strong>Índice:</strong> Optimización de queries</li>
+                            </ul>
+                        </article>
+                        <article class="card error-log">
+                            <h2>⚠️ Errores Comunes</h2>
+                            <div class="error-item">
+                                <strong>N+1 Query Problem</strong>
+                                <p>Evita hacer una query por cada objeto. Usa joins o selectinload</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Sin migraciones</strong>
+                                <p>Siempre usa Alembic para cambios de schema</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Conexiones sin pool</strong>
+                                <p>Usa connection pooling para producción</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="nav-footer">
+                        <button class="btn-secondary" onclick="switchPart('p2')">← Volver a Parte 2</button>
+                        <button class="btn-primary" onclick="switchPart('p4')">Ir a Parte 4: Concurrencia →</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= PARTE 4: CONCURRENCIA (TESLA) ================= -->
+            <div id="part-p4" class="part-container bg-tesla">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Parte 4: Concurrencia y Rendimiento</h1>
+                    <p>Faro Industrial: Tesla. Sistemas en tiempo real, procesamiento paralelo.</p>
+                </header>
+
+                <div class="internal-nav">
+                    <button onclick="scrollToSection('p4-intro')">Inicio</button>
+                    <button onclick="scrollToSection('p4-faro')">Faro: Tesla</button>
+                    <button onclick="scrollToSection('p4-async')">Async/Await</button>
+                    <button onclick="scrollToSection('p4-celery')">Colas de Tareas</button>
+                    <button onclick="scrollToSection('p4-proyecto')">Proyecto Hilo</button>
+                    <button onclick="scrollToSection('p4-quiz')">Quiz</button>
+                    <button onclick="scrollToSection('p4-anexos')">Anexos</button>
+                </div>
+
+                <section id="p4-intro" class="section">
+                    <article class="card">
+                        <h2>Tu Sistema No Procesa Una Misión a la Vez</h2>
+                        <p>Aprende a manejar miles de peticiones concurrentes con asyncio, threading, y colas de tareas distribuidas.</p>
+                    </article>
+                </section>
+
+                <section id="p4-faro" class="section">
+                    <article class="card">
+                        <h2>El Faro Industrial: Tesla</h2>
+                        <p>Tesla procesa datos de millones de vehículos en tiempo real. Concurrencia, procesamiento paralelo, y sistemas distribuidos son esenciales.</p>
+                    </article>
+                </section>
+
+                <section id="p4-async" class="section">
+                    <article class="card">
+                        <h2>Async/Await con asyncio</h2>
+                        <p>Python moderno es asíncrono. Aprende a escribir código no-bloqueante que maneja miles de conexiones simultáneas.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># Async API con aiohttp</span>
+import asyncio
+import aiohttp
+
+async def procesar_mision(session, mision_id):
+    """Procesa una misión de forma asíncrona."""
+    async with session.get(f"https://api.telemetria.com/{mision_id}") as resp:
+        datos = await resp.json()
+        return actualizar_mision(mision_id, datos)
+
+async def procesar_lote(misiones: list):
+    """Procesa múltiples misiones concurrentemente."""
+    async with aiohttp.ClientSession() as session:
+        tasks = [procesar_mision(session, m) for m in misiones]
+        resultados = await asyncio.gather(*tasks, return_exceptions=True)
+    return resultados
+
+<span class="comment"># Ejecutar</span>
+asyncio.run(procesar_lote([1, 2, 3, 4, 5]))</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p4-celery" class="section">
+                    <article class="card">
+                        <h2>Colas de Tareas con Celery</h2>
+                        <p>Para tareas pesadas (reportes, emails, procesamiento), usa colas asíncronas con Celery + Redis.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># tasks.py - Tareas Celery</span>
+from celery import Celery
+
+app = Celery('misiones', broker='redis://localhost:6379/0')
+
+@app.task
+def generar_reporte_mision(mision_id):
+    """Genera reporte en background."""
+    mision = db.obtener_mision(mision_id)
+    reporte = crear_pdf(mision)
+    enviar_email(mision.comandante, reporte)
+    return f"Reporte generado para {mision_id}"
+
+<span class="comment"># Uso</span>
+task = generar_reporte_mision.delay(123)
+resultado = task.get()  # Espera el resultado</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p4-proyecto" class="section">
+                    <article class="card">
+                        <h2>Proyecto Hilo: Sistema Concurrente (v5.5)</h2>
+                        <p>Tu API ahora maneja miles de peticiones por segundo. Las tareas pesadas se procesan en background.</p>
+
+                        <div class="challenge">
+                            <h3>🛠️ Tu Turno</h3>
+                            <p>1. Convierte tu API a asíncrona con FastAPI + asyncio.</p>
+                            <p>2. Implementa Celery para tareas en background.</p>
+                            <p>3. Configura Redis como broker de colas.</p>
+                            <p>4. Haz profiling y optimiza bottlenecks.</p>
+                            <p>5. Prueba carga con 100+ peticiones concurrentes.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p4-quiz" class="section">
+                    <article class="card quiz-card">
+                        <h2>📝 Quiz de Validación - Parte 4</h2>
+                        <div class="quiz-question">
+                            <p><strong>1. ¿Qué palabra clave define una función async?</strong></p>
+                            <label><input type="radio" name="q1" value="a"> a) async def</label>
+                            <label><input type="radio" name="q1" value="b"> b) await def</label>
+                            <label><input type="radio" name="q1" value="c"> c) async function</label>
+                            <p class="quiz-feedback" id="p4-q1-feedback"></p>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. ¿Qué hace Celery?</strong></p>
+                            <label><input type="radio" name="q2" value="a"> a) Base de datos</label>
+                            <label><input type="radio" name="q2" value="b"> b) Cola de tareas distribuidas</label>
+                            <label><input type="radio" name="q2" value="c"> c) Framework web</label>
+                            <p class="quiz-feedback" id="p4-q2-feedback"></p>
+                        </div>
+                        <button class="btn-primary" onclick="checkQuiz('p4')">Verificar Respuestas</button>
+                        <p class="quiz-result" id="p4-result"></p>
+                    </article>
+                </section>
+
+                <section id="p4-anexos" class="section">
+                    <div class="grid-2">
+                        <article class="card">
+                            <h2>📖 Glosario P4</h2>
+                            <ul>
+                                <li><strong>Async/Await:</strong> Programación asíncrona</li>
+                                <li><strong>asyncio:</strong> Librería estándar para async</li>
+                                <li><strong>Celery:</strong> Cola de tareas distribuidas</li>
+                                <li><strong>Redis:</strong> Cache y broker de mensajes</li>
+                                <li><strong>Profiling:</strong> Análisis de rendimiento</li>
+                                <li><strong>GIL:</strong> Global Interpreter Lock (Python)</li>
+                            </ul>
+                        </article>
+                        <article class="card error-log">
+                            <h2>⚠️ Errores Comunes</h2>
+                            <div class="error-item">
+                                <strong>Blocking en async</strong>
+                                <p>No uses time.sleep() en código async. Usa asyncio.sleep()</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Await sin async</strong>
+                                <p>Solo puedes usar await dentro de funciones async def</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Celery sin broker</strong>
+                                <p>Celery necesita Redis o RabbitMQ como broker</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="nav-footer">
+                        <button class="btn-secondary" onclick="switchPart('p3')">← Volver a Parte 3</button>
+                        <button class="btn-primary" onclick="switchPart('p5')">Ir a Parte 5: Deployment →</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= PARTE 5: DEPLOYMENT (AIRBNB) ================= -->
+            <div id="part-p5" class="part-container bg-airbnb">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Parte 5: Deployment y DevOps</h1>
+                    <p>Faro Industrial: Airbnb. Infrastructure as Code, CI/CD, producción.</p>
+                </header>
+
+                <div class="internal-nav">
+                    <button onclick="scrollToSection('p5-intro')">Inicio</button>
+                    <button onclick="scrollToSection('p5-faro')">Faro: Airbnb</button>
+                    <button onclick="scrollToSection('p5-docker')">Docker</button>
+                    <button onclick="scrollToSection('p5-cicd')">CI/CD</button>
+                    <button onclick="scrollToSection('p5-proyecto')">Proyecto Hilo</button>
+                    <button onclick="scrollToSection('p5-quiz')">Quiz</button>
+                    <button onclick="scrollToSection('p5-anexos')">Anexos</button>
+                </div>
+
+                <section id="p5-intro" class="section">
+                    <article class="card">
+                        <h2>Tu Sistema No Vive en Tu Laptop</h2>
+                        <p>Es hora de llevar tu sistema a producción. Docker, CI/CD, cloud, y monitoreo profesional.</p>
+                    </article>
+                </section>
+
+                <section id="p5-faro" class="section">
+                    <article class="card">
+                        <h2>El Faro Industrial: Airbnb</h2>
+                        <p>Airbnb maneja infraestructura compleja con Kubernetes, CI/CD automatizado, y monitoreo en tiempo real. El estándar de DevOps moderno.</p>
+                    </article>
+                </section>
+
+                <section id="p5-docker" class="section">
+                    <article class="card">
+                        <h2>Contenedores con Docker</h2>
+                        <p>Docker hace que tu sistema sea reproducible en cualquier entorno. No más "funciona en mi máquina".</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># Dockerfile</span>
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+EXPOSE 8000
+
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+<span class="comment"># docker-compose.yml</span>
+version: '3.8'
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://user:pass@db:5432/misiones
+      - REDIS_URL=redis://redis:6379
+    depends_on:
+      - db
+      - redis
+  
+  db:
+    image: postgres:15
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+  
+  redis:
+    image: redis:7
+  
+  worker:
+    build: .
+    command: celery -A tasks worker --loglevel=info
+    depends_on:
+      - redis
+
+volumes:
+  postgres_data:</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p5-cicd" class="section">
+                    <article class="card">
+                        <h2>CI/CD con GitHub Actions</h2>
+                        <p>Automatiza tests, builds y deployments. Cada push ejecuta tu pipeline de calidad.</p>
+
+                        <div class="code-block">
+<pre><code><span class="comment"># .github/workflows/ci-cd.yml</span>
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      
+      - name: Run tests
+        run: pytest --cov=src --cov-report=xml
+      
+      - name: Upload coverage
+        uses: codecov/codecov-action@v3
+  
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to production
+        run: ./deploy.sh
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}</code></pre>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p5-proyecto" class="section">
+                    <article class="card">
+                        <h2>Proyecto Hilo: Sistema en Producción (v6.0)</h2>
+                        <p>Tu sistema está containerizado, con CI/CD automático, desplegado en la nube, y monitoreado en tiempo real.</p>
+
+                        <div class="challenge">
+                            <h3>🛠️ Tu Turno (Proyecto Final)</h3>
+                            <p>1. Crea Dockerfile optimizado (multi-stage build).</p>
+                            <p>2. Configura docker-compose para todos los servicios.</p>
+                            <p>3. Implementa pipeline CI/CD en GitHub Actions.</p>
+                            <p>4. Despliega en cloud (AWS, GCP, o Railway/Render).</p>
+                            <p>5. Configura monitoreo con logs y métricas.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="p5-quiz" class="section">
+                    <article class="card quiz-card">
+                        <h2>📝 Quiz de Validación - Parte 5</h2>
+                        <div class="quiz-question">
+                            <p><strong>1. ¿Qué hace un Dockerfile?</strong></p>
+                            <label><input type="radio" name="q1" value="a"> a) Define cómo construir una imagen</label>
+                            <label><input type="radio" name="q1" value="b"> b) Ejecuta contenedores</label>
+                            <label><input type="radio" name="q1" value="c"> c) Gestiona bases de datos</label>
+                            <p class="quiz-feedback" id="p5-q1-feedback"></p>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. ¿Qué es CI/CD?</strong></p>
+                            <label><input type="radio" name="q2" value="a"> a) Code Interface / Code Deploy</label>
+                            <label><input type="radio" name="q2" value="b"> b) Continuous Integration / Continuous Deployment</label>
+                            <label><input type="radio" name="q2" value="c"> c) Cloud Infrastructure / Cloud Data</label>
+                            <p class="quiz-feedback" id="p5-q2-feedback"></p>
+                        </div>
+                        <button class="btn-primary" onclick="checkQuiz('p5')">Verificar Respuestas</button>
+                        <p class="quiz-result" id="p5-result"></p>
+                    </article>
+                </section>
+
+                <section id="p5-anexos" class="section">
+                    <div class="grid-2">
+                        <article class="card">
+                            <h2>📖 Glosario P5</h2>
+                            <ul>
+                                <li><strong>Docker:</strong> Plataforma de contenedores</li>
+                                <li><strong>CI/CD:</strong> Integración y Deployment Continuos</li>
+                                <li><strong>GitHub Actions:</strong> Automatización de workflows</li>
+                                <li><strong>Kubernetes:</strong> Orquestación de contenedores</li>
+                                <li><strong>Prometheus:</strong> Monitoreo y alertas</li>
+                                <li><strong>Secrets:</strong> Credenciales seguras</li>
+                            </ul>
+                        </article>
+                        <article class="card error-log">
+                            <h2>⚠️ Errores Comunes</h2>
+                            <div class="error-item">
+                                <strong>Secrets en código</strong>
+                                <p>Nunca commits passwords o API keys. Usa variables de entorno</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Imagen muy grande</strong>
+                                <p>Usa multi-stage builds para reducir tamaño de imagen</p>
+                            </div>
+                            <div class="error-item">
+                                <strong>Sin health checks</strong>
+                                <p>Configura health checks para monitoreo de servicios</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="nav-footer">
+                        <button class="btn-secondary" onclick="switchPart('p4')">← Volver a Parte 4</button>
+                        <button class="btn-primary" onclick="switchPart('post')">Ir a Post Python II →</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ================= POST PYTHON II ================= -->
+            <div id="part-post" class="part-container bg-post">
+                <div class="overlay"></div>
+                
+                <header class="part-header">
+                    <h1>Post Python II</h1>
+                    <p>Cierre, Certificación y Siguientes Pasos Profesionales</p>
+                </header>
+
+                <section class="section">
+                    <article class="card">
+                        <h2>🎉 Has Completado el Curso Python II</h2>
+                        <p>Tu viaje de transformación está completo. Comenzaste con un script de consola en el Curso I. Ahora tienes un <strong>sistema profesional desplegado</strong>.</p>
+                        
+                        <div class="evolution-timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-badge">I-P1</span>
+                                <p><strong>Script Lineal</strong> - Consola, variables básicas</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">I-P3</span>
+                                <p><strong>Objetos + JSON</strong> - POO, persistencia simple</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">II-P1</span>
+                                <p><strong>Código Robusto</strong> - Testing, logging, excepciones</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">II-P2</span>
+                                <p><strong>API REST</strong> - FastAPI, autenticación, endpoints</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">II-P3</span>
+                                <p><strong>Bases de Datos</strong> - SQLAlchemy, MongoDB, ORM</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">II-P4</span>
+                                <p><strong>Concurrencia</strong> - Async, Celery, Redis</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="timeline-badge">II-P5</span>
+                                <p><strong>Producción</strong> - Docker, CI/CD, Cloud, Monitoreo</p>
+                            </div>
+                        </div>
+
+                        <div class="stats-box">
+                            <h3>📊 Tu Sistema Ahora Tiene:</h3>
+                            <ul>
+                                <li>✅ ~2000+ líneas de código profesional</li>
+                                <li>✅ >80% test coverage</li>
+                                <li>✅ API REST documentada con Swagger</li>
+                                <li>✅ Base de datos relacional + NoSQL</li>
+                                <li>✅ Procesamiento asíncrono y colas de tareas</li>
+                                <li>✅ Containerizado con Docker</li>
+                                <li>✅ CI/CD automatizado</li>
+                                <li>✅ Desplegado en la nube</li>
+                            </ul>
+                        </div>
+                    </article>
+                    
+                    <article class="card">
+                        <h2>🚀 Rutas de Especialización Profesional</h2>
+                        <div class="grid-2">
+                            <div class="route-card">
+                                <h3>🔧 Backend Engineer</h3>
+                                <p>APIs, microservicios, arquitectura distribuida</p>
+                                <ul>
+                                    <li>FastAPI / Django Advanced</li>
+                                    <li>Message Queues (Kafka, RabbitMQ)</li>
+                                    <li>Microservicios con Kubernetes</li>
+                                    <li>System Design</li>
+                                </ul>
+                            </div>
+                            <div class="route-card">
+                                <h3>📊 Data Engineer</h3>
+                                <p>Pipelines de datos, ETL, big data</p>
+                                <ul>
+                                    <li>Apache Airflow</li>
+                                    <li>Spark, Hadoop</li>
+                                    <li>Data Warehousing</li>
+                                    <li>dbt, Snowflake</li>
+                                </ul>
+                            </div>
+                            <div class="route-card">
+                                <h3>☁️ DevOps Engineer</h3>
+                                <p>Infraestructura, automatización, cloud</p>
+                                <ul>
+                                    <li>Terraform, Ansible</li>
+                                    <li>AWS / GCP / Azure</li>
+                                    <li>Kubernetes avanzado</li>
+                                    <li>Observability (Prometheus, Grafana)</li>
+                                </ul>
+                            </div>
+                            <div class="route-card">
+                                <h3>🤖 ML Engineer</h3>
+                                <p>Machine Learning en producción</p>
+                                <ul>
+                                    <li>TensorFlow / PyTorch</li>
+                                    <li>MLflow, Kubeflow</li>
+                                    <li>Model Deployment</li>
+                                    <li>MLOps</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h2>📜 Certificaciones Recomendadas</h2>
+                        <ul class="resource-list">
+                            <li><strong>PCPP (Certified Professional in Python Programming):</strong> Certificación oficial de Python Institute</li>
+                            <li><strong>AWS Certified Developer:</strong> Para especialización en cloud AWS</li>
+                            <li><strong>CKAD (Certified Kubernetes Application Developer):</strong> Para contenedores y orquestación</li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <h2>🎯 Tu Proyecto como Portafolio</h2>
+                        <p>El Sistema de Misiones que construiste es una <strong>pieza de portafolio profesional</strong>. Úsalo para:</p>
+                        <ul>
+                            <li>✅ Demostrar habilidades en entrevistas técnicas</li>
+                            <li>✅ Contribuir a proyectos open source</li>
+                            <li>✅ Ofrecer servicios como freelance</li>
+                            <li>✅ Base para productos propios</li>
+                        </ul>
+                    </article>
+
+                    <div class="quote-box" style="text-align: center; margin: 3rem 0; padding: 2rem; background: linear-gradient(135deg, rgba(48,105,152,0.2) 0%, rgba(255,212,59,0.1) 100%);">
+                        <p style="font-size: 1.2rem; color: var(--text-main);">"Primero haz que funcione, luego haz que esté bien, luego haz que sea rápido."</p>
+                        <p style="margin-top: 1rem; color: var(--text-muted);">— Kent Beck, Padre del Extreme Programming</p>
+                    </div>
+
+                    <div class="certification-box" style="text-align: center; margin: 2rem 0; padding: 2rem; border: 2px solid var(--accent-yellow); border-radius: 12px;">
+                        <h3 style="color: var(--accent-yellow); margin-bottom: 1rem;">🏆 Certificado de Completación</h3>
+                        <p>Has completado el Curso Python II con MUAR 2.0</p>
+                        <p style="margin-top: 1rem; color: var(--text-muted);">Nivel: Desarrollador Python Junior-Mid</p>
+                        <button class="btn-primary" style="margin-top: 1.5rem;" onclick="alert('Funcionalidad de certificado PDF en desarrollo')">📄 Descargar Certificado</button>
+                    </div>
+
+                    <div class="nav-footer" style="justify-content: center; margin-top: 2rem;">
+                        <button class="btn-secondary" onclick="location.reload()">🔄 Reiniciar Curso</button>
+                        <button class="btn-primary" onclick="window.open('https://github.com', '_blank')">📂 Ver Proyecto en GitHub</button>
+                    </div>
+
+                    <footer class="course-footer" style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(45,55,72,0.5); color: var(--text-muted);">
+                        <p>Curso Python II con MUAR 2.0</p>
+                        <p style="font-size: 0.9rem; margin-top: 0.5rem;">Metodología de aprendizaje orgánico y recursivo</p>
+                        <p style="font-size: 0.8rem; margin-top: 1rem;">© 2026 - De Script a Sistema Profesional</p>
+                    </footer>
+                </section>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
